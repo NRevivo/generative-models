@@ -1,0 +1,16 @@
+# Datasets and model checkpoints (downloaded / produced at runtime)
+data/
+checkpoints/
+*.pt
+*.pth
+*.tar.gz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
