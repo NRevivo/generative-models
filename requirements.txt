@@ -4,4 +4,6 @@ numpy
 matplotlib
 pillow
 tqdm
+opencv-python
+scikit-image
 jupyter
